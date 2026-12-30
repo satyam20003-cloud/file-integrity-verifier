@@ -63,21 +63,21 @@ python integrity_checker.py
 
 ## 3. Create a Baseline Snapshot (Option 1)
 
-**When prompted, enter 1.**
+**-->When prompted, enter 1.**
 
-**Enter the folder path you want to monitor (for example, sample_evidence), or press Enter to scan the current folder.**
+**-->Enter the folder path you want to monitor (for example, sample_evidence), or press Enter to scan the current folder.**
 
-**The tool scans every file inside and saves a baseline.json file with timestamps, file sizes, SHA-256 hashes, and MD5 hashes.**
+**-->The tool scans every file inside and saves a baseline.json file with timestamps, file sizes, SHA-256 hashes, and MD5 hashes.**
 
 ## 4. Simulate Tampering & Verify Integrity (Option 2)
 
-**Open sample_evidence/log.txt and change even one character or number (e.g., altering a transaction amount).**
+**1).Open sample_evidence/log.txt and change even one character or number (e.g., altering a transaction amount).**
 
-**Run python integrity_checker.py again.**
+**2).Run python integrity_checker.py again.**
 
-**Enter 2 and provide the same folder path (sample_evidence).**
+**3).Enter 2 and provide the same folder path (sample_evidence).**
 
-**The script will immediately flag MODIFIED (Hash Mismatch) and print the original vs. new SHA-256 hashes side by side.**
+**4).The script will immediately flag MODIFIED (Hash Mismatch) and print the original vs. new SHA-256 hashes side by side.**
 
 ## What It Reports
 
