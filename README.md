@@ -46,7 +46,51 @@ file-integrity-verifier/
 └── sample_evidence/
     └── log.txt            # Fictional bank transaction log used for testing
 
+```
+
 ## How to Run (Step-by-Step)
 
-**1. Clone the Repository:** git clone [https://github.com/satyam20003-cloud/file-integrity-verifier.git](https://github.com/satyam20003-cloud/file-integrity-verifier.git)
+**1. Clone the Repository:**
+```text
+git clone [https://github.com/satyam20003-cloud/file-integrity-verifier.git](https://github.com/satyam20003-cloud/file-integrity-verifier.git)
 cd file-integrity-verifier
+```
+
+**2. Run the Script:**
+```text
+python integrity_checker.py
+```
+
+## 3. Create a Baseline Snapshot (Option 1)
+
+**When prompted, enter 1.**
+
+**Enter the folder path you want to monitor (for example, sample_evidence), or press Enter to scan the current folder.**
+
+**The tool scans every file inside and saves a baseline.json file with timestamps, file sizes, SHA-256 hashes, and MD5 hashes.**
+
+## 4. Simulate Tampering & Verify Integrity (Option 2)
+
+**Open sample_evidence/log.txt and change even one character or number (e.g., altering a transaction amount).**
+
+**Run python integrity_checker.py again.**
+
+**Enter 2 and provide the same folder path (sample_evidence).**
+
+**The script will immediately flag MODIFIED (Hash Mismatch) and print the original vs. new SHA-256 hashes side by side.**
+
+## What It Reports
+
+**Status**	    **Meaning**
+**Unchanged:**	  File exists in both scans and its SHA-256 hash matches the baseline exactly.
+**Modified:**	  File content was changed after the baseline was created (hash mismatch).
+**Deleted:**	    File was present during baseline creation but is now missing.
+**Newly:**       Added	A new file was placed in the folder after the baseline was created.
+
+## Disclaimer
+**The transaction log inside sample_evidence/log.txt contains 100% fictional test data created strictly for demonstrating hash verification and tamper detection.**
+
+### Author
+**Satyam Mishra**
+
+**B.E. Computer Science & Engineering, C.K. Pithawala College of Engineering & Technology (CKPCET), GTU, Surat**
