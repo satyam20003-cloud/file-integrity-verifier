@@ -47,5 +47,6 @@ file-integrity-verifier/
     └── log.txt            # Fictional bank transaction log used for testing
 
 ## How to Run (Step-by-Step)
-**1. Clone the Repository:**git clone [https://github.com/satyam20003-cloud/file-integrity-verifier.git](https://github.com/satyam20003-cloud/file-integrity-verifier.git)
+
+**1. Clone the Repository:** git clone [https://github.com/satyam20003-cloud/file-integrity-verifier.git](https://github.com/satyam20003-cloud/file-integrity-verifier.git)
 cd file-integrity-verifier
