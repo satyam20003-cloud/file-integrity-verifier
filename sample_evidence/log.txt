@@ -1,0 +1,12 @@
+=== GALAXY CREDIT UNION - TRANSACTION LOG (TEST DATA) ===
+DATE: 2025-12-01
+SERVER: VAULT-NODE-99
+
+[00:01:12] TXN_ID: 00001 | ACC: 9999-XXXX-0001 | USER: Bruce Wayne       | TYPE: DEPOSIT  | AMOUNT: $999,999,999.00 | NOTE: Batmobile repairs
+[00:04:45] TXN_ID: 00002 | ACC: 9999-XXXX-0002 | USER: Darth Vader       | TYPE: WITHDRAW | AMOUNT: $4,500,000.00   | NOTE: excellent Star plumbing
+[00:09:18] TXN_ID: 00003 | ACC: 9999-XXXX-0003 | USER: Gandalf the Grey  | TYPE: TRANSFER | AMOUNT: $12.50          | NOTE: Fireworks & pipe-weed
+[00:14:33] TXN_ID: 00004 | ACC: 9999-XXXX-0004 | USER: Shrek             | TYPE: DEPOSIT  | AMOUNT: $50.00          | NOTE: Swamp property tax refund
+[00:22:07] TXN_ID: 00005 | ACC: 9999-XXXX-0005 | USER: Tony Stark        | TYPE: WITHDRAW | AMOUNT: $8,000,000.00   | NOTE: New arc reactor battery
+[00:30:59] TXN_ID: 00006 | ACC: 9999-XXXX-0006 | USER: Captain Jack      | TYPE: WITHDRAW | AMOUNT: $3.00           | NOTE: Rum bottle deposit
+
+=== END OF LOG ===

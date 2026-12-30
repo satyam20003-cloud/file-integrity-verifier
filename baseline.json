@@ -1,0 +1,22 @@
+{
+    "created_at": "2026-12-30T17:52:54",
+    "target_directory": "D:\\Engineering-projects\\semester-7\\file-integrity-verifier",
+    "total_files": 3,
+    "files": {
+        "README.md.txt": {
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "md5": "d41d8cd98f00b204e9800998ecf8427e",
+            "size_bytes": 0
+        },
+        "integrity_checker.py": {
+            "sha256": "b126f7db7f705051962ae5449a9b8b2bfd8fd0af3999e79e2fb16b9a827c980c",
+            "md5": "e7d9366665c88297c9a54e2988102346",
+            "size_bytes": 4711
+        },
+        "sample_evidence\\log.txt": {
+            "sha256": "1f5522fa413cc6b3dab7d4a4db60ca1fff318576da4e91ab6cecd096f05df239",
+            "md5": "e3b510d1a780e2ac020f8d1b80c8fd5d",
+            "size_bytes": 1005
+        }
+    }
+}
