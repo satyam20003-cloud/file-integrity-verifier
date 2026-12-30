@@ -80,7 +80,8 @@ python integrity_checker.py
 
 ## What It Reports
 
-**Status**	       **Meaning**
+**Status**	            **Meaning**
+
 **Unchanged:**	  File exists in both scans and its SHA-256 hash matches the baseline exactly.
 
 **Modified:**	  File content was changed after the baseline was created (hash mismatch).
