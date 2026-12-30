@@ -6,7 +6,7 @@ A lightweight, offline **Digital Forensics** command-line utility built in Pytho
 
 ## Demo Output (Tamper Detection)
 
-![Terminal Output Showing Hash Mismatch Detection](demo_output.png)
+![Terminal Output Showing Hash Mismatch Detection](demo_output1.png)(demo_output2.png)(demo_output3.png)
 
 ---
 
